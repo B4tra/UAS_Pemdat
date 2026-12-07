@@ -1,0 +1,13 @@
+{
+  "selected_k": 15,
+  "random_state": 42,
+  "n_samples": 8807,
+  "n_features": 100,
+  "fit_times_seconds": {
+    "kmeans": 0.43605,
+    "agglomerative": 4.07731,
+    "gmm_fit": 6.5311,
+    "gmm_predict": 0.0067,
+    "gmm_total": 6.537799
+  }
+}

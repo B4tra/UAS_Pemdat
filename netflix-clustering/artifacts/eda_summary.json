@@ -1,0 +1,28 @@
+{
+  "n_rows": 8807,
+  "n_columns": 12,
+  "n_movies": 6131,
+  "n_tv_shows": 2676,
+  "release_year_min": 1925,
+  "release_year_max": 2021,
+  "n_unique_genres": 42,
+  "description_missing": 0,
+  "description_duplicates": 32,
+  "description_words_mean": 23.88,
+  "description_words_median": 24.0,
+  "description_words_max": 48,
+  "missing_pct_by_column": {
+    "show_id": 0.0,
+    "type": 0.0,
+    "title": 0.0,
+    "director": 29.91,
+    "cast": 9.37,
+    "country": 9.44,
+    "date_added": 0.11,
+    "release_year": 0.0,
+    "rating": 0.05,
+    "duration": 0.03,
+    "listed_in": 0.0,
+    "description": 0.0
+  }
+}

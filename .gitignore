@@ -1,0 +1,14 @@
+# Virtual environment (jangan di-push; buat ulang dengan: python -m venv venv)
+venv/
+.venv/
+
+# Cache Python dan Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# File sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

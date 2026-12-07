@@ -1,0 +1,4 @@
+method,n_queries,top_n,seed,mean_jaccard,shared_genre_pct,avg_candidate_pool,search_reduction_pct,eval_time_ms,jaccard_lift_vs_random,shared_genre_gain_pp
+Random Baseline,500,10,42,0.09883,26.02,8806.0,0.0,19.09,1.0,0.0
+Global Cosine,500,10,42,0.17842,38.3,8806.0,0.0,789.38,1.8053,12.28
+Cluster-Restricted Cosine,500,10,42,0.18078333333333332,38.26,1480.44,83.19,293.47,1.8292,12.24
